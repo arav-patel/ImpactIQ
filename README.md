@@ -4,6 +4,8 @@
 [![Framework](https://img.shields.io/badge/Stack-scikit--learn%20%7C%20pandas%20%7C%20streamlit-orange.svg)]()
 
 > **Project Origin:** ImpactIQ is a machine learning implementation extending an independent research proposal (originally titled **"FieldSense,"** submitted to the **MIT THINK Scholars Program**). The project investigates whether multi-modal data fusion—integrating kinematic head impact sensors with post-impact neuro-cognitive assessments—can overcome the individual limitations of single-modality concussion monitoring.
+>
+> 🔗 **[Live Demo](https://impact-iq.streamlit.app/)**
 
 ---
 
@@ -69,6 +71,8 @@ ImpactIQ/
 
 *Note: Metrics derived from the most recent evaluation (2026-08-12).*
 
+- **Concussion History Sensitivity:** The model's sensitivity to concussion history scales with impact severity — it shows minimal effect at low-magnitude impacts, but meaningfully shifts predictions at moderate-to-high impacts (a few points of probability).
+
 ---
 
 ## 🚀 Interactive Demo Setup
@@ -77,6 +81,7 @@ ImpactIQ/
 2. **Generate Data:** `python3 data/generate_synthetic_data.py`
 3. **Train Models:** `python3 models/train_models.py`
 4. **Launch Demo:** `streamlit run demo/app.py`
+5. **View Live:** Access the [Live Demo](https://impact-iq.streamlit.app/).
 
 ---
 
