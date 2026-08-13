@@ -77,7 +77,7 @@ ImpactIQ/
 
 ## 🚀 Interactive Demo Setup
 
-1. **Clone & Install:** `git clone https://github.com/aravpatel/ImpactIQ.git && cd ImpactIQ && pip install -r requirements.txt`
+1. **Clone & Install:** `git clone https://github.com/arav-patel/ImpactIQ.git && cd ImpactIQ && pip install -r requirements.txt`
 2. **Generate Data:** `python3 data/generate_synthetic_data.py`
 3. **Train Models:** `python3 models/train_models.py`
 4. **Launch Demo:** `streamlit run demo/app.py`
